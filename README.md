@@ -1,6 +1,7 @@
 # Omar Elshamy
 
 I build small, pure-Python libraries for Arabic text, numbers and dates. MIT, no heavy dependencies, and every package is on PyPI under the same name.
+**Documentation, install commands and runnable recipes: <https://omarelshamy25x.github.io/shamy/>**
 
 **Text and search**
 - [shamy-arabic-nlp](https://github.com/omarelshamy25x/shamy-arabic-nlp) — normalization, Arabizi (Latin chat Arabic) to Arabic script, and a trainable dialect classifier baseline.
